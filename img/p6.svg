@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Tomates Orgánicos">
+  <rect width="400" height="300" fill="#EBEBE4"/>
+  <ellipse cx="200" cy="242" rx="135" ry="14" fill="#191C1A" opacity="0.14"/>
+  <!-- Tomate izquierdo -->
+  <circle cx="132" cy="182" r="48" fill="#D93829"/>
+  <ellipse cx="116" cy="166" rx="12" ry="7" transform="rotate(-30 116 166)" fill="#FFFFFF" opacity="0.28"/>
+  <path d="M132 134 L122 122 M132 134 L144 122 M132 134 L132 118" stroke="#2D6A4F" stroke-width="4" stroke-linecap="round"/>
+  <!-- Tomate derecho -->
+  <circle cx="268" cy="182" r="48" fill="#C92E20"/>
+  <ellipse cx="252" cy="166" rx="12" ry="7" transform="rotate(-30 252 166)" fill="#FFFFFF" opacity="0.24"/>
+  <path d="M268 134 L258 122 M268 134 L280 122 M268 134 L268 118" stroke="#2D6A4F" stroke-width="4" stroke-linecap="round"/>
+  <!-- Tomate central al frente -->
+  <circle cx="200" cy="196" r="54" fill="#E63E2E"/>
+  <ellipse cx="180" cy="176" rx="14" ry="8" transform="rotate(-30 180 176)" fill="#FFFFFF" opacity="0.32"/>
+  <path d="M200 142 L186 128 M200 142 L214 128 M200 142 L200 122 M200 142 L182 146 M200 142 L218 146" stroke="#2D6A4F" stroke-width="5" stroke-linecap="round"/>
+</svg>

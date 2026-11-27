@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Administrador — Mercado Fresco</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0d6efd">
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="contenedor navbar-contenido">
+        <a class="logo" href="index.html">Mercado Fresco</a>
+
+        <nav class="nav-enlaces" id="nav-enlaces">
+          <a href="index.html">Inicio</a>
+          <a href="catalogo.html">Catálogo</a>
+          <a href="contacto.html">Contacto</a>
+          <a class="activo" href="admin.html">Admin</a>
+        </nav>
+
+        <div class="nav-acciones">
+          <button type="button" class="btn-tema" id="btn-tema">Modo oscuro</button>
+          <a class="btn-carrito" href="carrito.html">
+            Carrito (<span id="contador-carrito">0</span>)
+          </a>
+          <button type="button" class="btn-menu" id="btn-menu">Menú</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="cabecera-pagina">
+        <div class="contenedor">
+          <h1>Panel de administrador</h1>
+          <p>Inicia sesión para agregar alimentos, editar precios o eliminar productos.</p>
+        </div>
+      </section>
+
+      <section class="seccion">
+        <div class="contenedor">
+          <!-- Pantalla de Inicio de Sesión -->
+          <div class="login-caja" id="admin-login-caja">
+            <h2>Iniciar sesión</h2>
+            <p class="login-subtitulo">Ingresa tus credenciales de administrador para continuar.</p>
+
+            <form class="admin-form" id="form-login-admin" novalidate>
+              <div class="campo">
+                <label for="login-usuario">Usuario</label>
+                <input
+                  type="text"
+                  id="login-usuario"
+                  class="input"
+                  placeholder="Tu usuario"
+                  autocomplete="username"
+                  required
+                />
+              </div>
+
+              <div class="campo">
+                <label for="login-password">Contraseña</label>
+                <input
+                  type="password"
+                  id="login-password"
+                  class="input"
+                  placeholder="Tu contraseña"
+                  autocomplete="current-password"
+                  required
+                />
+              </div>
+
+              <span class="texto-error" id="login-error"></span>
+
+              <button type="submit" class="btn btn-principal">Entrar al panel</button>
+            </form>
+
+            <p class="login-ayuda">
+              Datos de prueba: usuario <strong>admin</strong> · contraseña <strong>1234</strong>
+            </p>
+          </div>
+
+          <!-- Contenido del Panel (solo visible cuando hay sesión activa) -->
+          <div id="admin-panel" style="display: none;">
+            <div class="admin-sesion-barra">
+              <span>Sesión iniciada como <strong>admin</strong></span>
+              <button type="button" class="btn btn-peligro" id="btn-cerrar-sesion">
+                Cerrar sesión
+              </button>
+            </div>
+
+            <div class="admin-grid">
+              <!-- Formulario para agregar o editar producto -->
+              <div class="admin-caja">
+                <h2 id="titulo-form-admin">Agregar producto</h2>
+
+                <form class="admin-form" id="form-admin-producto">
+                  <input type="hidden" id="producto-id" />
+
+                  <div class="campo">
+                    <label for="admin-nombre">Nombre del producto</label>
+                    <input
+                      type="text"
+                      id="admin-nombre"
+                      class="input"
+                      placeholder="Ej. Queso Oaxaca Fresco (400 g)"
+                      required
+                    />
+                  </div>
+
+                  <div class="campo">
+                    <label for="admin-categoria">Categoría</label>
+                    <select id="admin-categoria" class="input" required>
+                      <option value="Panadería">Panadería</option>
+                      <option value="Lácteos">Lácteos</option>
+                      <option value="Despensa">Despensa</option>
+                      <option value="Bebidas">Bebidas</option>
+                      <option value="Frutas y Verduras">Frutas y Verduras</option>
+                    </select>
+                  </div>
+
+                  <div class="campo">
+                    <label for="admin-precio">Precio (MXN)</label>
+                    <input
+                      type="number"
+                      id="admin-precio"
+                      class="input"
+                      min="1"
+                      step="0.5"
+                      placeholder="Ej. 125"
+                      required
+                    />
+                  </div>
+
+                  <div class="campo">
+                    <label for="admin-imagen">Imagen del producto</label>
+                    <select id="admin-imagen" class="input" required>
+                      <option value="src/assets/images/food_sourdough_bread_1795138389947.jpg">
+                        Pan artesanal
+                      </option>
+                      <option value="src/assets/images/food_goat_cheese_1795138389633.jpg">
+                        Queso artesanal
+                      </option>
+                      <option value="src/assets/images/food_olive_oil_1795138389167.jpg">
+                        Botella de aceite
+                      </option>
+                      <option value="src/assets/images/food_wildflower_honey_1795138389579.jpg">
+                        Frasco de miel
+                      </option>
+                      <option value="src/assets/images/food_ground_coffee_1795138389927.jpg">
+                        Bolsa de café
+                      </option>
+                      <option value="src/assets/images/food_strawberry_jam_1795138390002.jpg">
+                        Frasco de mermelada
+                      </option>
+                      <option value="src/assets/images/food_greek_yogurt_1795138655979.jpg">
+                        Yogur con moras
+                      </option>
+                      <option value="src/assets/images/food_organic_tomatoes_1795138389474.jpg">
+                        Tomates frescos
+                      </option>
+                      <option value="src/assets/images/food_hass_avocados_1795138389714.jpg">
+                        Aguacates frescos
+                      </option>
+                      <option value="src/assets/images/food_butter_croissants_1795138657207.jpg">
+                        Croissants recién horneados
+                      </option>
+                    </select>
+                  </div>
+
+                  <div class="campo">
+                    <label for="admin-descripcion">Descripción</label>
+                    <textarea
+                      id="admin-descripcion"
+                      class="input"
+                      rows="4"
+                      placeholder="Describe brevemente el producto..."
+                      required
+                    ></textarea>
+                  </div>
+
+                  <label class="campo-checkbox">
+                    <input type="checkbox" id="admin-destacado" />
+                    <span>Mostrar como producto destacado en Inicio</span>
+                  </label>
+
+                  <div class="admin-form-botones">
+                    <button type="submit" class="btn btn-principal" id="btn-guardar-admin">
+                      Guardar producto
+                    </button>
+                    <button
+                      type="button"
+                      class="btn btn-secundario"
+                      id="btn-cancelar-admin"
+                      style="display: none;"
+                    >
+                      Cancelar edición
+                    </button>
+                  </div>
+                </form>
+              </div>
+
+              <!-- Lista de productos actuales -->
+              <div class="admin-caja">
+                <div class="admin-cabecera-lista">
+                  <h2>Productos actuales (<span id="admin-total">0</span>)</h2>
+                  <button type="button" class="btn btn-secundario" id="btn-restaurar-admin">
+                    Restaurar originales
+                  </button>
+                </div>
+
+                <div class="admin-lista" id="lista-admin-productos">
+                  <p>Cargando productos...</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="contenedor footer-contenido">
+        <span>© 2026 Mercado Fresco</span>
+        <div class="footer-enlaces">
+          <a href="index.html">Inicio</a>
+          <a href="catalogo.html">Catálogo</a>
+          <a href="carrito.html">Carrito</a>
+          <a href="contacto.html">Contacto</a>
+          <a href="admin.html">Admin</a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="js/admin.js"></script>
+  </body>
+</html>

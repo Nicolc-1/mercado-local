@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Queso Curado de Cabra">
+  <rect width="400" height="300" fill="#EBEBE4"/>
+  <ellipse cx="200" cy="235" rx="125" ry="15" fill="#191C1A" opacity="0.14"/>
+  <!-- Base de queso -->
+  <path d="M92 156 L268 106 L312 162 L134 218 Z" fill="#F7D774"/>
+  <path d="M92 156 L134 218 L134 228 L92 168 Z" fill="#D9AE3E"/>
+  <path d="M134 218 L312 162 L312 204 L134 228 Z" fill="#E6BC4E"/>
+  <!-- Agujeros del queso -->
+  <circle cx="176" cy="196" r="10" fill="#C49529"/>
+  <circle cx="226" cy="186" r="7" fill="#C49529"/>
+  <circle cx="268" cy="176" r="9" fill="#C49529"/>
+  <circle cx="198" cy="152" r="8" fill="#E6BC4E"/>
+  <circle cx="236" cy="142" r="5" fill="#E6BC4E"/>
+  <!-- Corteza superior -->
+  <path d="M92 156 L268 106" stroke="#C49529" stroke-width="5" stroke-linecap="round"/>
+</svg>

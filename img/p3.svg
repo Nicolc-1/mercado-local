@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Aceite de Oliva Extra Virgen">
+  <rect width="400" height="300" fill="#EBEBE4"/>
+  <ellipse cx="200" cy="252" rx="76" ry="11" fill="#191C1A" opacity="0.14"/>
+  <!-- Corcho y cuello -->
+  <rect x="184" y="42" width="32" height="18" rx="3" fill="#B5895A"/>
+  <rect x="180" y="58" width="40" height="44" rx="4" fill="#3B6E38"/>
+  <!-- Cuerpo de botella -->
+  <path d="M180 102 L148 134 L148 242 Q148 250 158 250 L242 250 Q252 250 252 242 L252 134 L220 102 Z" fill="#4A7C3A"/>
+  <!-- Brillo en vidrio -->
+  <rect x="160" y="138" width="12" height="96" rx="6" fill="#8AB86E" opacity="0.45"/>
+  <!-- Etiqueta -->
+  <rect x="158" y="148" width="84" height="68" rx="4" fill="#FAF7EE" stroke="#C5B99A" stroke-width="1.5"/>
+  <circle cx="200" cy="176" r="14" fill="#6B8E23"/>
+  <path d="M200 162 Q212 154 214 166 Q204 170 200 162 Z" fill="#2D6A4F"/>
+  <rect x="172" y="198" width="56" height="5" rx="2" fill="#2D6A4F"/>
+</svg>

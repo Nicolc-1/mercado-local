@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carrito — Mercado Fresco</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0d6efd">
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="contenedor navbar-contenido">
+        <a class="logo" href="index.html">Mercado Fresco</a>
+
+        <nav class="nav-enlaces" id="nav-enlaces">
+          <a href="index.html">Inicio</a>
+          <a href="catalogo.html">Catálogo</a>
+          <a href="contacto.html">Contacto</a>
+          <a href="admin.html">Admin</a>
+        </nav>
+
+        <div class="nav-acciones">
+          <button type="button" class="btn-tema" id="btn-tema">Modo oscuro</button>
+          <a class="btn-carrito activo" href="carrito.html">
+            Carrito (<span id="contador-carrito">0</span>)
+          </a>
+          <button type="button" class="btn-menu" id="btn-menu">Menú</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="cabecera-pagina">
+        <div class="contenedor">
+          <h1>Carrito de compras</h1>
+          <p>Revisa tus alimentos seleccionados antes de confirmar tu pedido.</p>
+        </div>
+      </section>
+
+      <section class="seccion">
+        <div class="contenedor" id="zona-carrito">
+          <p>Cargando carrito...</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="contenedor footer-contenido">
+        <span>© 2026 Mercado Fresco</span>
+        <div class="footer-enlaces">
+          <a href="index.html">Inicio</a>
+          <a href="catalogo.html">Catálogo</a>
+          <a href="carrito.html">Carrito</a>
+          <a href="contacto.html">Contacto</a>
+          <a href="admin.html">Admin</a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="js/carrito.js"></script>
+  </body>
+</html>

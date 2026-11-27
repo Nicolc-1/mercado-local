@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Mermelada Casera de Fresa">
+  <rect width="400" height="300" fill="#EBEBE4"/>
+  <ellipse cx="200" cy="248" rx="84" ry="12" fill="#191C1A" opacity="0.14"/>
+  <!-- Tapa de tela roja -->
+  <path d="M140 82 Q200 64 260 82 L268 108 Q200 100 132 108 Z" fill="#C93B3B"/>
+  <rect x="148" y="102" width="104" height="8" rx="4" fill="#F2E2C4"/>
+  <!-- Frasco de vidrio con mermelada -->
+  <rect x="134" y="110" width="132" height="132" rx="18" fill="#B82532"/>
+  <rect x="146" y="120" width="18" height="110" rx="9" fill="#E85A67" opacity="0.45"/>
+  <!-- Etiqueta -->
+  <rect x="156" y="144" width="88" height="62" rx="6" fill="#FFFBF2" stroke="#D9CBB0" stroke-width="1.5"/>
+  <!-- Fresa dibujada en la etiqueta -->
+  <path d="M200 184 C190 184, 188 168, 200 162 C212 168, 210 184, 200 184 Z" fill="#D93829"/>
+  <path d="M194 162 L200 156 L206 162" fill="none" stroke="#2D6A4F" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="172" y="192" width="56" height="5" rx="2" fill="#7A2E2E"/>
+</svg>

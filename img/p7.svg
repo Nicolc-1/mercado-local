@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Aguacates Hass">
+  <rect width="400" height="300" fill="#EBEBE4"/>
+  <ellipse cx="200" cy="246" rx="125" ry="14" fill="#191C1A" opacity="0.14"/>
+  <!-- Aguacate entero detrás -->
+  <path d="M148 76 C122 76, 102 152, 102 192 C102 226, 124 242, 148 242 C172 242, 194 226, 194 192 C194 152, 174 76, 148 76 Z" fill="#2A4D2E"/>
+  <ellipse cx="136" cy="146" rx="10" ry="20" transform="rotate(14 136 146)" fill="#4D7C46" opacity="0.5"/>
+  <!-- Mitad de aguacate al frente -->
+  <path d="M242 84 C214 84, 190 156, 190 194 C190 228, 214 244, 242 244 C270 244, 294 228, 294 194 C294 156, 270 84, 242 84 Z" fill="#2D5232"/>
+  <path d="M242 94 C220 94, 200 158, 200 192 C200 220, 220 234, 242 234 C264 234, 284 220, 284 192 C284 158, 264 94, 242 94 Z" fill="#A7C957"/>
+  <path d="M242 104 C226 104, 210 162, 210 192 C210 214, 226 226, 242 226 C258 226, 274 214, 274 192 C274 162, 258 104, 242 104 Z" fill="#DCE896"/>
+  <!-- Hueso central -->
+  <circle cx="242" cy="192" r="24" fill="#7F4F24"/>
+  <ellipse cx="234" cy="184" rx="7" ry="5" fill="#A67244" opacity="0.6"/>
+</svg>

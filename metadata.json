@@ -1,0 +1,6 @@
+{
+  "name": "Obtura Studio — Catálogo de Fotografía y Óptica",
+  "description": "Catálogo multipágina de cámaras telemétricas, lentes de precisión, iluminación de estudio y accesorios fotográficos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

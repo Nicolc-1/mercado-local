@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contacto — Mercado Fresco</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0d6efd">
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="contenedor navbar-contenido">
+        <a class="logo" href="index.html">Mercado Fresco</a>
+
+        <nav class="nav-enlaces" id="nav-enlaces">
+          <a href="index.html">Inicio</a>
+          <a href="catalogo.html">Catálogo</a>
+          <a class="activo" href="contacto.html">Contacto</a>
+          <a href="admin.html">Admin</a>
+        </nav>
+
+        <div class="nav-acciones">
+          <button type="button" class="btn-tema" id="btn-tema">Modo oscuro</button>
+          <a class="btn-carrito" href="carrito.html">
+            Carrito (<span id="contador-carrito">0</span>)
+          </a>
+          <button type="button" class="btn-menu" id="btn-menu">Menú</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="cabecera-pagina">
+        <div class="contenedor">
+          <h1>Contacto</h1>
+          <p>Escríbenos si tienes preguntas sobre nuestros productos o entregas a domicilio.</p>
+        </div>
+      </section>
+
+      <section class="seccion">
+        <div class="contenedor contacto-grid">
+          <aside class="contacto-caja">
+            <h2>Información de la tienda</h2>
+            <p>Preparamos pedidos frescos todos los días de lunes a sábado.</p>
+            <div class="contacto-datos">
+              <div><strong>Correo:</strong> pedidos@mercadofresco.com</div>
+              <div><strong>Horario:</strong> 08:00 a 19:00 hrs</div>
+              <div><strong>Dirección:</strong> Calle del Mercado 128</div>
+            </div>
+          </aside>
+
+          <div class="contacto-caja">
+            <h2>Formulario de mensaje</h2>
+            <form class="contacto-form" id="form-contacto" novalidate>
+              <div class="campo">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" class="input" placeholder="Tu nombre" />
+                <span class="texto-error" id="error-nombre"></span>
+              </div>
+
+              <div class="campo">
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" class="input" placeholder="ejemplo@correo.com" />
+                <span class="texto-error" id="error-correo"></span>
+              </div>
+
+              <div class="campo">
+                <label for="asunto">Asunto</label>
+                <input type="text" id="asunto" class="input" placeholder="Consulta sobre pedido o producto" />
+                <span class="texto-error" id="error-asunto"></span>
+              </div>
+
+              <div class="campo">
+                <label for="mensaje">Mensaje</label>
+                <textarea
+                  id="mensaje"
+                  class="input"
+                  rows="5"
+                  placeholder="Escribe tu mensaje (mínimo 15 caracteres)..."
+                ></textarea>
+                <span class="texto-error" id="error-mensaje"></span>
+              </div>
+
+              <div id="estado-contacto"></div>
+
+              <div>
+                <button type="submit" class="btn btn-principal">Enviar mensaje</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="contenedor footer-contenido">
+        <span>© 2026 Mercado Fresco</span>
+        <div class="footer-enlaces">
+          <a href="index.html">Inicio</a>
+          <a href="catalogo.html">Catálogo</a>
+          <a href="carrito.html">Carrito</a>
+          <a href="contacto.html">Contacto</a>
+          <a href="admin.html">Admin</a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="js/contacto.js"></script>
+  </body>
+</html>

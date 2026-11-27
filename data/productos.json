@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "nombre": "Pan Artesanal de Masa Madre",
+    "categoria": "Panadería",
+    "precio": 95,
+    "imagen": "src/assets/images/food_sourdough_bread_1795138389947.jpg",
+    "destacado": true,
+    "descripcion": "Hogaza horneada cada mañana con harina de trigo molida a la piedra y fermentación lenta de 24 horas. Corteza crujiente y miga suave."
+  },
+  {
+    "id": 2,
+    "nombre": "Queso Curado de Cabra (300 g)",
+    "categoria": "Lácteos",
+    "precio": 175,
+    "imagen": "src/assets/images/food_goat_cheese_1795138389633.jpg",
+    "destacado": false,
+    "descripcion": "Queso semicurado elaborado con leche fresca de pastoreo. Sabor equilibrado y textura firme ideal para tablas o ensaladas."
+  },
+  {
+    "id": 3,
+    "nombre": "Aceite de Oliva Extra Virgen (750 ml)",
+    "categoria": "Despensa",
+    "precio": 260,
+    "imagen": "src/assets/images/food_olive_oil_1795138389167.jpg",
+    "destacado": true,
+    "descripcion": "Aceite prensado en frío de primera extracción con aroma frutal fresco y notas ligeras de hierba recién cortada."
+  },
+  {
+    "id": 4,
+    "nombre": "Miel Pura de Flores (500 g)",
+    "categoria": "Despensa",
+    "precio": 145,
+    "imagen": "src/assets/images/food_wildflower_honey_1795138389579.jpg",
+    "destacado": false,
+    "descripcion": "Miel cruda sin filtrar recolectada en praderas silvestres. Perfecta para endulzar infusiones, yogur o tostadas."
+  },
+  {
+    "id": 5,
+    "nombre": "Café Molido de Altura (400 g)",
+    "categoria": "Bebidas",
+    "precio": 215,
+    "imagen": "src/assets/images/food_ground_coffee_1795138389927.jpg",
+    "destacado": true,
+    "descripcion": "Grano 100% arábica de tueste medio con notas a cacao y caramelo. Molido ideal para cafetera de filtro o prensa francesa."
+  },
+  {
+    "id": 8,
+    "nombre": "Mermelada Casera de Fresa (350 g)",
+    "categoria": "Despensa",
+    "precio": 110,
+    "imagen": "src/assets/images/food_strawberry_jam_1795138390002.jpg",
+    "destacado": false,
+    "descripcion": "Preparada con un 70% de fresas enteras de temporada y azúcar de caña, sin conservantes ni colorantes artificiales."
+  },
+  {
+    "id": 9,
+    "nombre": "Yogur Griego Artesanal (500 g)",
+    "categoria": "Lácteos",
+    "precio": 85,
+    "imagen": "src/assets/images/food_greek_yogurt_1795138655979.jpg",
+    "destacado": false,
+    "descripcion": "Yogur espeso elaborado con leche entera de rancho y cultivos vivos, sin azúcares añadidos. Ideal para desayunos con fruta o miel."
+  }
+]

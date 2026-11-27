@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Miel Pura de Flores">
+  <rect width="400" height="300" fill="#EBEBE4"/>
+  <ellipse cx="200" cy="248" rx="84" ry="12" fill="#191C1A" opacity="0.14"/>
+  <!-- Tapa metálica -->
+  <rect x="148" y="72" width="104" height="24" rx="5" fill="#D4A338"/>
+  <rect x="154" y="96" width="92" height="10" fill="#B58322"/>
+  <!-- Frasco de miel -->
+  <rect x="132" y="106" width="136" height="136" rx="20" fill="#F2A71B"/>
+  <rect x="144" y="118" width="22" height="110" rx="10" fill="#FFD166" opacity="0.55"/>
+  <!-- Etiqueta hexagonal simple -->
+  <rect x="154" y="144" width="92" height="62" rx="6" fill="#FFFDF5" stroke="#D4A338" stroke-width="2"/>
+  <circle cx="200" cy="170" r="10" fill="#F2A71B"/>
+  <rect x="172" y="188" width="56" height="6" rx="3" fill="#8C5A16"/>
+</svg>
